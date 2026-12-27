@@ -2,3 +2,4 @@
 ## Chapter 2
 ### Exercises
 - [1.1](https://github.com/zakh-d/devops-with-kubernetes-submissions/releases/tag/1.1)
+- [1.2](https://github.com/zakh-d/devops-with-kubernetes-submissions/releases/tag/1.2)

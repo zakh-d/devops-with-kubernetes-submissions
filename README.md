@@ -1,0 +1,4 @@
+# Solutions for devops-with-kubernetes course
+## Chapter 2
+### Exercises
+- [1.1](https://github.com/zakh-d/devops-with-kubernetes-submissions/releases/tag/1.1)

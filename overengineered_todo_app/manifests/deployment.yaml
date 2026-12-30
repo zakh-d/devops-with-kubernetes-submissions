@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
         - name: todo-app-server
-          image: 0x7d5/todo_app@sha256:b9d89d4c6dabfbf4a001fec6be4a6f05454d32fc46f2775af713ae3c4ed3725d
+          image: 0x7d5/todo_app:1.1.0

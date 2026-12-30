@@ -1,5 +1,20 @@
 # Todo app
 
+## Frontend
+
+The page is a React app in `frontend/`, built with [Vite](https://vite.dev/). The Dockerfile builds it in its own stage and FastAPI serves the result at `/`.
+
+To run it locally:
+
+```sh
+(cd frontend && npm ci && npm run build)
+uv run server
+```
+
+Then open <http://localhost:8000>. Set `STATIC_DIR` to serve a build from another directory.
+
+For live reload while editing the page, run `npm run dev` in `frontend/`.
+
 ## Build and publish to Docker Hub
 
 ```sh
